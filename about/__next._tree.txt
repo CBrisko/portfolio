@@ -2,9 +2,8 @@
 :HL["/portfolio/_next/static/media/7ba7fdb3c4ce885a-s.p.3w2qxf8a26hc2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/_next/static/media/c5f006ccf96c15fe-s.p.0a0h245ktd4x0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/me.png","image"]
-:HL["/portfolio/ensign.svg","image"]
-:HL["/portfolio/zupas.svg","image"]
-:HL["/portfolio/snowbasin.svg","image"]
+:HL["/portfolio/snowbasin.png","image"]
+:HL["/portfolio/zupas.png","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
-0:{"b":"8pjr3l5JIuL6qDCSzxajX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"gzsRa5e36_k7jJCYIjlC2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
