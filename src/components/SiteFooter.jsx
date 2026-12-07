@@ -26,7 +26,7 @@ const SiteFooter = () => (
         ))}
       </ul>
 
-      <p className="text-sm text-[color:var(--text-faint)]">© 2024 John Doe. All rights reserved.</p>
+      <p className="text-sm text-[color:var(--text-faint)]">© {new Date().getFullYear()} Caden Brisko. All rights reserved.</p>
     </div>
   </footer>
 );
