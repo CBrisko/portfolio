@@ -1,10 +1,10 @@
 :HL["/portfolio/_next/static/chunks/2j1ahn05_j82r.css","style"]
 :HL["/portfolio/_next/static/media/7ba7fdb3c4ce885a-s.p.3w2qxf8a26hc2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/portfolio/_next/static/media/c5f006ccf96c15fe-s.p.0a0h245ktd4x0.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/skills/python.svg","image"]
-:HL["/skills/colab.svg","image"]
-:HL["/skills/html.svg","image"]
-:HL["/skills/github.svg","image"]
+:HL["/portfolio/skills/python.svg","image"]
+:HL["/portfolio/skills/colab.svg","image"]
+:HL["/portfolio/skills/html.svg","image"]
+:HL["/portfolio/skills/github.svg","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"skills-review","h":96,"c":"$Q2"}]]
-0:{"b":"4yKAmXnBD5K63xaHgT4_E","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"8pjr3l5JIuL6qDCSzxajX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
