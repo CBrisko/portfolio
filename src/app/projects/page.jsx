@@ -1,4 +1,5 @@
 import ProjectCard from "../../components/ProjectCard";
+import { asset } from "../../lib/assets";
 
 export const metadata = {
   title: "Portfolio - Projects",
@@ -8,28 +9,28 @@ export const metadata = {
 const projects = [
   {
     name: "OpenClaw Assistant",
-    logo: "/next.svg",
+    logo: asset("/next.svg"),
     content:
       "A self-hosted AI assistant running on a Mac mini in my house. It manages my calendar and reminders, controls smart-home devices, and keeps watch on the services I care about. Everything runs locally over my own network.",
     link: "https://github.com/CBrisko/openclaw-assistant",
   },
   {
     name: "Magic Mirror",
-    logo: "/javascript.png",
+    logo: asset("/javascript.png"),
     content:
       "A Raspberry Pi and a repurposed display that act as a mirror in my room. They show the weather, my upcoming lift ticket, and the morning bus schedule so I am not scrambling to leave on time.",
     link: "https://github.com/CBrisko/magic-mirror",
   },
   {
     name: "HomeKit Sensor Bridge",
-    logo: "/html5.png",
+    logo: asset("/html5.png"),
     content:
       "A microcontroller rig with temperature, motion, and door sensors that I bridged into HomeKit. Lights, the garage, and the thermostat now all respond to what the sensors report.",
     link: "https://github.com/CBrisko/homekit-sensor-bridge",
   },
   {
     name: "Cisco Switch Lab",
-    logo: "/gt.png",
+    logo: asset("/gt.png"),
     content:
       "A home lab built around a Cisco switch: VLANs, trunking, static and dynamic addressing, and basic routing. It is how I turn the network theory from class into something I can break and rebuild.",
     link: "https://github.com/CBrisko/cisco-switch-lab",

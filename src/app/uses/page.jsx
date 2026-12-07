@@ -1,3 +1,5 @@
+import { asset } from "../../lib/assets";
+
 export const metadata = {
   title: "Portfolio - Uses",
   description: "Software, hardware, and tools I use for my projects.",
@@ -9,19 +11,19 @@ const categories = [
     items: [
       {
         name: "Visual Studio Code",
-        logo: "/uses/vscode.svg",
+        logo: asset("/uses/vscode.svg"),
         description:
           "My main editor for React and Next.js projects. I use it for coursework, personal projects, and keeping code organized.",
       },
       {
         name: "Git & GitHub",
-        logo: "/uses/github.svg",
+        logo: asset("/uses/github.svg"),
         description:
           "I use Git to track changes and GitHub to keep project repositories, share code, and collaborate.",
       },
       {
         name: "Terminal",
-        logo: "/uses/terminal.svg",
+        logo: asset("/uses/terminal.svg"),
         description:
           "The terminal is where I start the development server, install project dependencies, and run Git commands.",
       },
@@ -32,13 +34,13 @@ const categories = [
     items: [
       {
         name: "Figma",
-        logo: "/uses/figma.svg",
+        logo: asset("/uses/figma.svg"),
         description:
           "I use Figma to study the portfolio designs, plan page layouts, and compare spacing before building them.",
       },
       {
         name: "CSS",
-        logo: "/uses/css3.svg",
+        logo: asset("/uses/css3.svg"),
         description:
           "I write the styles that turn my pages into the layouts I designed, including the responsive breakpoints and dark mode.",
       },
@@ -49,19 +51,19 @@ const categories = [
     items: [
       {
         name: "Windows",
-        logo: "/uses/windows.svg",
+        logo: asset("/uses/windows.svg"),
         description:
           "The system I use for my day-to-day coursework and for running the tools I need for class.",
       },
       {
         name: "Apple",
-        logo: "/uses/apple.svg",
+        logo: asset("/uses/apple.svg"),
         description:
           "macOS on the machine that hosts my home server and assistant, keeping those services on my own network.",
       },
       {
         name: "Ubuntu Server",
-        logo: "/uses/ubuntu.svg",
+        logo: asset("/uses/ubuntu.svg"),
         description:
           "The Linux server behind my home projects, running the services that need to stay online on my network.",
       },
@@ -72,13 +74,13 @@ const categories = [
     items: [
       {
         name: "Raspberry Pi",
-        logo: "/uses/raspberry-pi.svg",
+        logo: asset("/uses/raspberry-pi.svg"),
         description:
           "This small computer powers projects like my magic mirror, sensors, and home automation experiments.",
       },
       {
         name: "Cisco switch",
-        logo: "/uses/cisco.svg",
+        logo: asset("/uses/cisco.svg"),
         description:
           "I use a switch in my home lab to practice VLANs, network addressing, and routing.",
       },

@@ -1,3 +1,5 @@
+import { asset } from "../lib/assets";
+
 export const experiences = 
 [
   {
@@ -5,20 +7,20 @@ export const experiences =
     jobTitle: "Information Technology Intern",
     startYear: "2026",
     endYear: "current",
-    logo: "/ensign.svg",
+    logo: asset("/ensign.svg"),
   },
   {
     organization: "Café Zupas",
     jobTitle: "Shift Lead",
     startYear: "2024",
     endYear: "current",
-    logo: "/zupas.svg",
+    logo: asset("/zupas.svg"),
   },
   {
     organization: "Snowbasin",
     jobTitle: "Ski School Instructor",
     startYear: "2023",
     endYear: "2025",
-    logo: "/snowbasin.svg",
+    logo: asset("/snowbasin.svg"),
   },
 ];

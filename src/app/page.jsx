@@ -4,6 +4,7 @@ import WorkWidget from "../components/WorkWidget";
 import SkillsWidget from "../components/SkillsWidget";
 import {experiences} from "../data/experience";
 import Link from "next/link";
+import { asset } from "../lib/assets";
 
 
 export const metadata = {
@@ -41,10 +42,10 @@ const articles = [
 
 
 const skills = [
-  { name: "HTML5", icon: "/html5.png", proficiency: 90 },
-  { name: "CSS3", icon: "/css3.png", proficiency: 85 },
-  { name: "JavaScript", icon: "/javascript.png", proficiency: 70 },
-  { name: "Git & GitHub", icon: "/gt.png", proficiency: 75 },
+  { name: "HTML5", icon: asset("/html5.png"), proficiency: 90 },
+  { name: "CSS3", icon: asset("/css3.png"), proficiency: 85 },
+  { name: "JavaScript", icon: asset("/javascript.png"), proficiency: 70 },
+  { name: "Git & GitHub", icon: asset("/gt.png"), proficiency: 75 },
 ];
 
 export default function Home() {
@@ -54,7 +55,7 @@ export default function Home() {
         <div className="mb-12 flex flex-col items-start">
           <img
             className="mb-5 h-14 w-14 rounded-full border-2 border-white object-cover shadow-sm dark:border-zinc-800"
-            src="/me.png"
+            src={asset("/me.png")}
             alt="Caden Brisko"
             width="56"
             height="56"
@@ -90,9 +91,9 @@ export default function Home() {
             <h2 id="latest-title" className="text-xl font-semibold tracking-tight text-zinc-950 dark:text-white">
               Latest
             </h2>
-            <a className="text-sm font-medium text-teal-700 transition hover:text-teal-900 dark:text-teal-300 dark:hover:text-teal-200" href="/projects">
+            <Link className="text-sm font-medium text-teal-700 transition hover:text-teal-900 dark:text-teal-300 dark:hover:text-teal-200" href="/projects">
               View projects <span aria-hidden="true">↗</span>
-            </a>
+            </Link>
           </div>
           <div className="divide-y divide-zinc-200 dark:divide-white/10">
             {articles.map((article) => (

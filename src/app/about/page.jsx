@@ -1,5 +1,6 @@
 import WorkTimeline from "../../components/WorkTimeline";
 import {experiences} from "../../data/experience";
+import { asset } from "../../lib/assets";
 
 export const metadata = {
   title: "Portfolio - About",
@@ -11,7 +12,7 @@ export default function About() {
   return (
     <main className="page">
       <section className="hero">
-        <img className="avatar" src="/me.png" alt="Caden Brisko" />
+        <img className="avatar" src={asset("/me.png")} alt="Caden Brisko" />
         <h1 className="hero-title">About me</h1>
         <p className="hero-subtitle">
           A short version of who I am and what I am working on.
@@ -19,7 +20,7 @@ export default function About() {
       </section>
 
       <div className="about-grid">
-        <img className="about-photo" src="/me.png" alt="Caden Brisko" />
+        <img className="about-photo" src={asset("/me.png")} alt="Caden Brisko" />
         <div className="about-body">
           <p>
             I am Caden Brisko, an information technology student at Ensign College

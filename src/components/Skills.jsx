@@ -1,8 +1,10 @@
+import { asset } from "../lib/assets";
+
 const SKILLS = [
-  { name: "Python", level: "Beginner", percent: 25, icon: "/skills/python.svg" },
-  { name: "Google Colab", level: "Beginner", percent: 25, icon: "/skills/colab.svg" },
-  { name: "HTML", level: "Beginner", percent: 25, icon: "/skills/html.svg" },
-  { name: "GitHub", level: "Beginner", percent: 25, icon: "/skills/github.svg" },
+  { name: "Python", level: "Beginner", percent: 25, icon: asset("/skills/python.svg") },
+  { name: "Google Colab", level: "Beginner", percent: 25, icon: asset("/skills/colab.svg") },
+  { name: "HTML", level: "Beginner", percent: 25, icon: asset("/skills/html.svg") },
+  { name: "GitHub", level: "Beginner", percent: 25, icon: asset("/skills/github.svg") },
 ];
 
 const SkillItem = ({ name, level, percent, icon }) => (
