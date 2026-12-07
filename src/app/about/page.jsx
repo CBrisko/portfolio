@@ -36,9 +36,10 @@ export default function About() {
             an assistant that keeps track of my calendar and reminders.
           </p>
           <p>
-            Outside of class I work as a shift lead at Café Zupas, and I spent a
-            few winters teaching skiing at Snowbasin. Both jobs taught me more
-            about patience and communication than any textbook.
+            Outside of class I work as a shift lead at Café Zupas and as an
+            administrative assistant at Snowbasin, where I also spent a few
+            winters teaching skiing. These jobs taught me more about patience
+            and communication than any textbook.
           </p>
           <p>
             This portfolio is my class project for CS 220. I am keeping it as a

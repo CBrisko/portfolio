@@ -10,7 +10,7 @@ export default function WorkWidget({ title, content, experiences }) {
         {experiences.map((experience, index) => (
           <li
             className="flex items-center gap-3 border-t border-zinc-100 py-3 first:border-0 dark:border-white/10"
-            key={experience.organization}
+            key={`${experience.organization}-${experience.jobTitle}`}
             data-testid={`workWidgetItem${index}`}
           >
             <img

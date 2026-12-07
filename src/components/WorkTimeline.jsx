@@ -10,7 +10,7 @@ export default function WorkTimeline({ experiences, limit }) {
       data-testid="workTimeline"
     >
       {items.map((experience, index) => (
-        <li className="relative" data-testid={`workTimelineItem${index}`} key={experience.organization}>
+        <li className="relative" data-testid={`workTimelineItem${index}`} key={`${experience.organization}-${experience.jobTitle}`}>
           <span
             aria-hidden="true"
             className="absolute -left-[2.6rem] top-1 h-4 w-4 rounded-full border-[3px] border-white bg-teal-600 dark:border-zinc-950 dark:bg-teal-300"
